@@ -71,5 +71,5 @@ int main(){
 
 Y se ve un poco más entendible
 
-|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)
+|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)|
 |----|----|----|----|
