@@ -47,7 +47,7 @@ En este ejemplo, se crea una variable temporal entera `i` en cero, si `i` es men
 También añadimos una nuevo operador `++`, que aumenta `i` en 1, también existe `--` que resta 1.
 
 ## while
-A diferencia de `for` donde se controla mucho mejor  el como se ejecuta, en `while` se puede seguir ejecutando mientras la condición asignada se siga cumpliendo, a este se le dice que el prgrama se ciclo, ya que nunca sale del ciclo o por otro lado nunca ejecutarse.
+A diferencia de `for` donde se controla mucho mejor  el como se ejecuta, en `while` se puede seguir ejecutando mientras la condición asignada se siga cumpliendo, a esto se le dice que el programa se ciclo, ya que nunca sale del ciclo y seguira ejecutandose.
 
 ```C++
 int a = 10;
