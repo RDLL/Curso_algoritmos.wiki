@@ -1,5 +1,3 @@
-# Variables
-
 ```C++
 #include <iostream>
 
