@@ -77,3 +77,6 @@ A diferencia de `while` no tenemos que preocuparnos porque no entre al ciclo per
 Todo dependera de nuestro propósito, ya que podríamos necesitar muchas ejecucaciones pero no saber cuantas, por ejemplo al buscar las raíces de una función, con `for` nos sería dificil determinar un número apropiado de ejecuciones y tener mas o menos ejecuciones de las necesarias, en cambio con `while` podrías salir cuando la encuentre y no tener que preocuparnos por el número de ejecuciones.
 
 Ahora que si queremos que algo se repita un n número de veces ya conocido, con `for` nos sería mucho mas sencillo implementarlo.
+
+|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)|
+|----|----|----|----|----|
