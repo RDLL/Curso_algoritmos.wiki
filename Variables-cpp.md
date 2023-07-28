@@ -74,5 +74,5 @@ Hay dos maneras de iniciar o asignar valores a una variable, ya sea asignarle un
 
 Para la lectura de datos de entrada haremos uso del objeto `cin` que representa al flujo estándar de entrada y el operador de extracción `>>`. Este operador lo que hace es extraer lo que se capture en el flujo hacia la variable que asignemos, en el caso del código de arriba, se guarda en la variable `d`
 
-|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)
+|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)|
 |----|----|----|----|
