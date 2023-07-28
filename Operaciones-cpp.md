@@ -67,5 +67,5 @@ En el caso de querer usar operaciones mas complejas tales como valor absoluto o 
 ´´´
 
 
-|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)
+|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)|
 |----|----|----|----|
