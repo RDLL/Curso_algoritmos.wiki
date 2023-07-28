@@ -122,3 +122,6 @@ Esto también se puede hacer con `if` combinado con `elif` pero serían demasiad
 
 ## break
 Es una sentencia que nos permite terminar y salir de un ciclo o un `switch` después de que determinado valor se cumpla, en el caso de no ponerlo en `switch` se ejecutarían los casos que siguen, también es posible usarlo en ciclos.
+
+|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|
+|----|----|----|----|
