@@ -176,3 +176,6 @@ cout << endl;
 Aquí no podemos hacerlo con un `for each`, ya que las matrices se manejan como arreglos de punteros, lo explicaremos cuando lleguemos a ese tema.
 
 Al igual que con los arreglos el tamaño de la matriz, dependerá de la memoria disponible.
+
+|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Funciones](https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp)|
+|----|----|

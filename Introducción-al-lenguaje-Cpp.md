@@ -1,10 +1,14 @@
 ```C++
+//Llamada a librería
 #include <iostream>
 
+//Función principal
 int main(){
     std::cout << "¡Hola Mundo!" << std::endl;
     return 0; 
 }
+
+//Esto es un comentario
 ```
 
 El códgio anterior es el ejemplo más sencillo de programación, nos imprimirá en la terminal el mensaje `¡Hola Mundo!`.
@@ -70,6 +74,15 @@ int main(){
 ```
 
 Y se ve un poco más entendible
+
+## Comentarios
+
+Los comentarios son una forma de decir que es lo que hace nuestro código o de ignorar partes del código que no funcionan o que simplemente no queremos, existen dos tipos de comentarios, los simples o de una sola línea y los multilínea o extensos.
+Los comentarios son ignorados por el compilador, es por esto que son útiles para el próposito anteriormente mencionado.
+
+Para definir un comentario simple se utiliza `//`, es útil cuando no hay mucho que explicar o para comentar una línea de código que no sirva o no nos guste.
+
+Para comentarios extensos se utiliza `/*` para abrir el comentario y `*/` para cerrar el comentario, todo lo que esté encerrado dentro de esto se tomara como un comentario, se pueden utilizar para incluir una breve introducción de lo que hace el código o por quien fue creado o para explicar un poco más detalle partes del código.
 
 |[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)|[Ciclos](https://github.com/RDLL/Curso_algoritmos/wiki/Ciclos-cpp)|
 |----|----|----|----|----|

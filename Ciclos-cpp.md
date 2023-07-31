@@ -78,5 +78,5 @@ Todo dependera de nuestro propósito, ya que podríamos necesitar muchas ejecuca
 
 Ahora que si queremos que algo se repita un n número de veces ya conocido, con `for` nos sería mucho mas sencillo implementarlo.
 
-|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)|
-|----|----|----|----|----|
+|[Home](https://github.com/RDLL/Curso_algoritmos/wiki)|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Variables](https://github.com/RDLL/Curso_algoritmos/wiki/Variables-cpp)|[Operaciones](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)|[Condicionales](https://github.com/RDLL/Curso_algoritmos/wiki/Condicionales-cpp)|[Arreglos](https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-cpp)|
+|----|----|----|----|----|----|
