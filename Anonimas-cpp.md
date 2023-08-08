@@ -102,8 +102,10 @@ Por ejemplo si no ponemos `a` como parámetro tendremos un error de compilación
 ```
 
 ### Especificador
+Es una manera de indicar como deben ser tratados los datos, por ejemplo si mandamos parámetros por valor, con la palabra `mutable` es posible modificarlos, de igual manera podemos poner la palabra `noexcept`, que nos indica que la expresión no arroja excepciones.
 
+### Tipo de retorno
+El tipo de retorno de ua función lambda es deducido automáticamente pero podemos definir el tipo de retorno con `->`, lo podemos omitir si retornamos un solo parámetro o no retornamos ninguno. Sin embargo cuando tenemos lambdas de orden superior(lambdas que aceptan o retornan otras lambda), es neceario especificar el tipo de retorno.
 
-
-|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Funciones](https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp)|[Recursividad](https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp)
+|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Funciones](https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp)|[Recursividad](https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
 |----|----|----|
