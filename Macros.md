@@ -20,6 +20,11 @@ Las macros no es mas que otra forma de definir código, la diferencia es que est
 Por ejemplo en el programa de arriba, definimos la macro `SUMA` que recibe dos parámetros y regresa la suma entre dichos parámetros, así que cuando hagamos uso de la macro, será reemplazado por la definición de la macro.
 
 Lo podemos ver así
+
 ```C++
+
 r = a+b;
 ```
+
+|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Funciones](https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp)|[Funciones anónimas](https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp)|[Recursividad](https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp)|
+|----|----|----|----|
