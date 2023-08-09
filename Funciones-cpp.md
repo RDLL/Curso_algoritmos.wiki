@@ -135,5 +135,10 @@ int suma(int a,int b){
 
 Aunque la variable `c` esta definida en la función `suma` no lo está en la función principal, ya que el ámbito en el que se encuentra definidad la variable `c` es el ámbito de la función `suma` y solo puede ser utilizada ahí, por lo que el código nos daría error.
 
-|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Funciones anónimas](https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp)|
-|----|----|
+|[Introducción][intro]|[Funciones anónimas][anon]|[Recursividad][rec]|[Macros][mac]|
+|----|----|----|----|
+
+[intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
+[anon]: https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp
+[rec]: https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
+[mac]: https://github.com/RDLL/Curso_algoritmos/wiki/Macros
