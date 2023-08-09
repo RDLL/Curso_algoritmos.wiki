@@ -54,7 +54,7 @@ long fibonacci(long x){
 Esto hará que se ejecuten todas las llamadas al stack.
 
 |[Introducción][intro]|[Funciones][fun]|[Funciones anónimas][anon]|[Macros][mac]|
-|----|----|----|----|----|
+|----|----|----|----|
 
 [intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
 [fun]: https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp
