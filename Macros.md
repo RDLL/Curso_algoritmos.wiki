@@ -26,5 +26,10 @@ Lo podemos ver así
 r = a+b;
 ```
 
-|[Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)|[Funciones](https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp)|[Funciones anónimas](https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp)|[Recursividad](https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp)|
+|[Introducción][intro]|[Funciones][fun]|[Funciones anónimas][anon]|[Recursividad][rec]|
 |----|----|----|----|
+
+[intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
+[anon]: https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp
+[rec]: https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
+[fun]: https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp
