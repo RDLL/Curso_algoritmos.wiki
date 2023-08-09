@@ -26,6 +26,11 @@ Lo podemos ver así
 r = a+b;
 ```
 
+## Usar o no usar macros
+
+Todo dependerá de lo que se quiera hacer, si bien las macros son bastante útiles, tienen ciertos incovenientes, como que no son depurables ni están tipadas, por lo que podríamos tener resultados inesperados.
+En todo caso es mejor usar funciones anónimas, dado que estás son la sustitución de las macros.
+
 |[Introducción][intro]|[Funciones][fun]|[Funciones anónimas][anon]|[Recursividad][rec]|
 |----|----|----|----|
 
