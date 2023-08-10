@@ -1,3 +1,5 @@
+# Apuntadores
+
 ```C++
 #include <iostream>
 
@@ -44,4 +46,67 @@ Para inicializar un puntero, simplemente usamos el operador de dirección `&` de
 
 ## Aritmética de apuntadores
 
-Como con otras variables en los apuntadores es posible hacer las operaciones de suma y resta, sin embargo en realidad lo que hace es cambiar la dirección de memoria, ya sea a una posición mas grande o más chica según la operación que se realice.
+Como con otras variables en los apuntadores es posible hacer las operaciones de suma y resta, sin embargo en realidad lo que hace es cambiar la dirección de memoria, ya sea a una posición mas grande o más chica según la operación en función de los bits del tipo de dato que estemos usando.
+
+```C++
+int a = 10;
+int *ptr = &a;
+cout << ptr << '\n';
+ptr++;
+cout << ptr << endl;
+```
+
+Tendríamos la siguente salida
+
+```Bash
+0x7ffe2a301fa4
+0x7ffe2a301fa8
+```
+
+Debido a que es un apuntador de tipo `int`, se desplaza 4 bytes de memoria o 32 bits.
+
+## Operador de dirección
+
+El operador de dirección se puede usar con cualquier variable, no solamente para declarar apuntadores, por ejemplo para comprobar la dirección a la que se apunta
+
+```C++
+double a = 10;
+double *ptr = &a;
+cout << &a << '\n';
+cout << ptr << endl;
+```
+
+Y la salida sería la misma, recordar que `double` ocupa 8 bytes de memoria.
+
+## Apuntador genérico
+
+Es un apuntador a tipo vacío o `void` que puede apuntar a cualquier tipo, es muy útil a la hora de trabajar con distintos tipos de datos sin embargo se desaconseja el uso sin realizar un cast, ya que se pueden tener problemas al querer acceder al contenido de la dirección a la que apunta.
+
+Se puede usar sin realizar cast
+
+```C++
+float a = 3.25;
+void *ptr = &a;
+cout << &a << '\n';
+cout << ptr << endl;
+```
+
+O haciendo cast
+
+```C++
+float a = 3.25;
+void *ptr;
+ptr = (float*) &a;
+cout << &a << '\n';
+cout << ptr << endl;
+```
+
+De esta manera el compilador sabe como tratar la reserva de memoria para `ptr`, aunque parezca que sería mejor utilizar un apuntador a `float`, bueno al menos para este caso si, pero teniendo una estructura como listas podríamos hacer registros que contengan diferentes tipos de datos u otras estructuras.
+
+|[Introducción][intro]|[Arreglos y apuntadores][aya]|[Arreglos de apuntadores][arp]|[Apuntadores a funciones][apf]|
+|----|----|----|----|
+
+[intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
+[apf]: https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp
+[arp]: https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
+[aya]: https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp

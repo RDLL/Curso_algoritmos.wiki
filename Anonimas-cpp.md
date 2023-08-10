@@ -1,3 +1,5 @@
+# Funciones anónimas
+
 ```C++
 #include <iostream>
 
