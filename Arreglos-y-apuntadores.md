@@ -110,6 +110,6 @@ cout << ptr[i] << '\n';
 |----|----|----|----|
 
 [intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
-[apf]: https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp
-[arp]: https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
-[ap]: https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp
+[apf]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores-a-funciones
+[arp]: https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-de-apuntadores
+[ap]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores

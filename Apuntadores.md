@@ -107,6 +107,6 @@ De esta manera el compilador sabe como tratar la reserva de memoria para `ptr`, 
 |----|----|----|----|
 
 [intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
-[apf]: https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp
-[arp]: https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
-[aya]: https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp
+[apf]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores-a-funciones
+[arp]: https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-de-apuntadores
+[aya]:https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-y-apuntadoresp

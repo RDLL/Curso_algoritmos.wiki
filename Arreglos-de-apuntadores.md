@@ -122,6 +122,6 @@ Esto de modificar los parámetros de salida, solo dependerá de si queremos darl
 |----|----|----|----|
 
 [intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
-[apf]: https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp
-[ap]: https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
-[aya]: https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp
+[apf]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores-a-funciones
+[ap]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores
+[aya]: https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-y-apuntadores

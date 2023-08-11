@@ -194,10 +194,11 @@ float get(float &y){
 }
 ```
 
-|[Introducción][intro]|[Apuntadores][ap]|[Arreglos y apuntadores][aya]|[Arreglo de apuntadores][arp]|
-|----|----|----|----|
+|[Introducción][intro]|[Apuntadores][ap]|[Arreglos y apuntadores][aya]|[Arreglo de apuntadores][arp]|[Estructuras][struct]|
+|----|----|----|----|----|
 
 [intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
-[arp]: https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp
-[ap]: https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
-[aya]: https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp
+[arp]: https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-de-apuntadores
+[ap]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores
+[aya]: https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-y-apuntadores
+[struct]: https://github.com/RDLL/Curso_algoritmos/wiki/Estructuras-cpp
