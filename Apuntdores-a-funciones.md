@@ -103,3 +103,101 @@ double *(*(*fptr)())[4]; // Apuntador a funcion que no recibe parámetros y devu
 char *(*(*fptr)(float))[10]; // Apuntador a funcion que recibe float y devuelve un puntero a un arreglo de 10 punteros a char
 bool *(*(*fptr)(double))[5]; // Apuntador a funcion que recibe double y devuelve un puntero a un arreglo de 5 punteros a bool
 ```
+
+### Arreglo de punteros a función
+
+ ```C++
+ void (*ptr[5])(int); //Arreglo de 5 apuntadores a funcion que recibe int y devuelve void
+ int (*ptr[7])(int,float); //Arreglo de 7 apuntadores a funcion que recibe int y float, y devuelve int
+ float (*ptr[4])(); //Arreglo de 4 apuntadores a funcion que no recibe parámetros y devuelve float
+ double (*ptr[5])(int &); //Arreglo de 5 apuntadores a funcion que recibe int y devuelve double
+ char (*ptr[8])(char,double &); //Arreglo de 8 apuntadores a funcion que recibe char y double, y devuelve char
+ bool (*ptr[5])(int); //Arreglo de 5 apuntadores a funcion que recibe int y devuelve bool
+ ```
+
+ **Cuando se tiene un arreglo de punteros a función, cada puntero deberá apuntar a una función con los parametros descritos**
+
+### Sustituyendo switch
+
+Por ejemplo un caso muy sencillo en el que podrías usar punteros a funciones, es cuando usamos `switch`, en vez de tener los `case` tendríamos funciones y un arreglo de apuntadores, apuntando a dichas funciones, por lo que solo tendríamos que mandar la posición donde se encuentre la función, como si se tratará del `case` sin embargo es más directo debido a que no se hace ninguna comparación y se manda directo el resultado.
+
+```C++
+#include <iostream>
+
+using namespace std;
+
+
+void suma(float &x, float &y);
+void resta(float &x, float &y);
+void multiplicacion(float &x, float &y);
+void division(float &x, float &y);
+void salida(float &x,float &y);
+float get(float &y);
+int menu();
+
+int main(){
+    float x,y;
+    x=y=0;
+    int op;
+    void (*fptr[5])(float &,float &);
+    fptr[0] = suma;
+    fptr[1] = resta;
+    fptr[2] = multiplicacion;
+    fptr[3] = division;
+    fptr[4] = salida;
+    op = menu();
+    fptr[op](x,y);
+    return 0;
+}
+
+void suma(float &x, float &y){
+    x = get(y);
+    cout << x + y << endl;
+}
+
+void multiplicacion(float &x, float &y){
+    x = get(y);
+    cout << x * y << endl;
+}
+
+void division(float &x, float &y){
+    x = get(y);
+    cout << x / y << endl;
+}
+
+void resta(float &x, float &y){
+    x = get(y);
+    cout << x - y << endl;
+}
+
+void salida(float &x, float &y){
+    cout << "Hasta luego" << endl;
+}
+
+int menu(){
+    int op;
+    cout << "Selecciona una opcion:\n";
+    cout << "1.- Suma\n";
+    cout << "2.- Resta\n";
+    cout << "3.- Multiplicacion\n";
+    cout << "4.- Division\n";
+    cout << "5.- Salir\n";
+    cin >> op;
+    return (op > 4 || op < 1) ? 4 : op-1;
+}
+
+float get(float &y){
+    float x;
+    cout << "Ingresa dos numeros:\n";
+    cin >> x >> y;
+    return x;
+}
+```
+
+|[Introducción][intro]|[Apuntadores][ap]|[Arreglos y apuntadores][aya]|[Arreglo de apuntadores][arp]|
+|----|----|----|----|
+
+[intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
+[arp]: https://github.com/RDLL/Curso_algoritmos/wiki/Anonimas-cpp
+[ap]: https://github.com/RDLL/Curso_algoritmos/wiki/Recursividad-cpp
+[aya]: https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp

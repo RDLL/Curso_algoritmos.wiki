@@ -53,7 +53,7 @@ Para decirle al compilador que vamos a crear una matriz usando arreglos usamos `
 int **ptr=NULL;
 ```
 
-Y creamos el arreglo de apuntadores indicando que se trata de apuntadores a enteros
+Y creamos el arreglo de apuntadores indicando que se trata de apuntadores
 
 ```C++
 ptr = new int*[rows];
