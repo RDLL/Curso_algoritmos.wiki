@@ -1,11 +1,10 @@
 Contenido
 * [Home](https://github.com/RDLL/Curso_algoritmos/wiki)
 * C++
-    * [Herramientas](https://github.com/RDLL/Curso_algoritmos/wiki/Herramientas)
     * [Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)
     * [Arreglos](https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-cpp)
     * [Funciones](https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp)
-    * [Apuntadores](https://github.com/RDLL/Curso_algoritmos/wiki/Operaciones-cpp)
+    * [Apuntadores](https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores)
     * [Estructuras](https://github.com/RDLL/Curso_algoritmos/wiki/Estructuras-cpp)
     * [Objetos](https://github.com/RDLL/Curso_algoritmos/wiki/Objetos-cpp)
     * [Ordenamiento](https://github.com/RDLL/Curso_algoritmos/wiki/Ordenamiento-cpp)
@@ -15,7 +14,6 @@ Contenido
     * [Manejo de archivos](https://github.com/RDLL/Curso_algoritmos/wiki/Ordenamiento-cpp)
     * [Plantillas](https://github.com/RDLL/Curso_algoritmos/wiki/Ordenamiento-cpp)
 * Python
-    * [Herramientas](https://github.com/RDLL/Curso_algoritmos/wiki/Herramientas)
     * [Introducción](https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp)
     * [Arreglos](https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-cpp)
     * [Funciones](https://github.com/RDLL/Curso_algoritmos/wiki/Funciones-cpp)
