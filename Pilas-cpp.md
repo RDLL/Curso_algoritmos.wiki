@@ -1,8 +1,8 @@
 # Pilas
 
-Son una estructura líneal que puede ser dinámica o estática, para que sea dinámica se requiere de otra estrucuta llamada lista.
+Son una estructura líneal que puede ser dinámica o estática, para que sea dinámica se requiere de otra estructura llamada lista.
 
-Tiene la carácteristica de que el primer elemento que entra es el primer elemento que sale, como en una pila de platos, donde los vamos sacando de arriba hacia abajo.
+Tiene la carácteristica de que el último elemento que entra es el primer elemento que sale (LIFO), como en una pila de platos, donde los vamos sacando de arriba hacia abajo.
 
 ```C++
 #include <iostream>
@@ -258,3 +258,12 @@ void PILA::vacia(){
 
 Y nuevamente incluimos la librería que creamos, esto es para que el archivo de implementación sepa de donde las tiene que sacar, y es la razón por la cuál incluimos `#ifndef`, que aunque si se esta declarando dos veces, en realidad se invoca una sola vez.
 
+|[Introducción][intro]|[Estructuras][ed]|[Colas][cl]|[Listas][lt]|[Arboles][ar]|[Objetos][poo]|
+|----|----|----|----|----|----|
+
+[intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
+[ed]: https://github.com/RDLL/Curso_algoritmos/wiki/Estructuras-cpp
+[cl]: https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-de-apuntadores
+[lt]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores
+[ar]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores
+[poo]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores

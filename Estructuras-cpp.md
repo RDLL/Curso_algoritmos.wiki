@@ -57,7 +57,7 @@ Hacer esto nos permite tener definiciones de la propia estructura dentro de si m
 |----|----|----|----|----|----|
 
 [intro]: https://github.com/RDLL/Curso_algoritmos/wiki/Introducci%C3%B3n-al-lenguaje-Cpp
-[pl]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores-a-funciones
+[pl]: https://github.com/RDLL/Curso_algoritmos/wiki/Pilas-cpp
 [cl]: https://github.com/RDLL/Curso_algoritmos/wiki/Arreglos-de-apuntadores
 [lt]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores
 [ar]: https://github.com/RDLL/Curso_algoritmos/wiki/Apuntadores
