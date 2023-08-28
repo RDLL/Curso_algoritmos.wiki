@@ -102,3 +102,5 @@ void imprimir(SIMPLE head){
 Esta función itera sobre cada elemento de la lista apuntado hacia la siguiente dirección de memoria.
 
 Como no se requiere modificar es que no se le pone asterisco en los parámetros.
+
+Si habrás notado en ningún momento se pide tamaño o cantidad de datos, simplemente se siguen insertando, esto es porque cada que se usa `new` se va reservando la dirección de memoria y simplemente se va recorriendo, en este caso como es inserción al inicio, el apuntador a `NULL` queda al final de la lista 
